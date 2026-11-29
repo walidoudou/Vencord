@@ -9,3 +9,88 @@
 .vc-message-decorations-wrapper > .vc-staff-badge {
     order: -1;
 }
+
+/* Hide the native APP tag when the merged tag is shown on the same row. */
+[data-vc-staff-merged] [class*="botTag"]:not(.vc-staff-badge, .vc-staff-badge *) {
+    display: none !important;
+}
+
+/* Settings editor */
+.vc-staff-editor {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.vc-staff-editor-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--background-base-lower, var(--background-secondary));
+}
+
+.vc-staff-editor-card[data-off="true"] .vc-staff-editor-preview {
+    opacity: 0.4;
+}
+
+.vc-staff-editor-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.vc-staff-editor-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.vc-staff-editor-name {
+    color: var(--header-primary, var(--text-default));
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.vc-staff-editor-desc {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.vc-staff-editor-preview {
+    padding: 0 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    white-space: nowrap;
+    background: var(--brand-500, #5865f2);
+    color: #fff;
+}
+
+.vc-staff-editor-toggles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.vc-staff-editor-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-default, var(--text-normal));
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.vc-staff-editor-reset {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    background: var(--button-secondary-background, #4e5058);
+    color: var(--white, #fff);
+    cursor: pointer;
+}
